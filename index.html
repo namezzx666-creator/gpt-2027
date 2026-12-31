@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071311">
+<meta name="description" content="GPT × 2027：来自 AI 的新年问候，送给世界上的每一个人。">
+<title>GPT · A New Beginning 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06100f;--panel:#0b1917;--mint:#9ce8cf;--mint2:#54c6a5;--white:#eff8f4;--muted:#91a59d;--line:rgba(156,232,207,.22);--violet:#c7a6ff;--gold:#ffe39a;--sky:#9bd8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:'Noto Sans SC',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 15% 20%,rgba(84,198,165,.16),transparent 42%),radial-gradient(ellipse at 85% 60%,rgba(199,166,255,.12),transparent 45%),linear-gradient(145deg,#071311,#040a0a 70%,#0a1218)}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.orb{position:fixed;width:520px;height:520px;border-radius:50%;filter:blur(95px);opacity:.15;z-index:-2;pointer-events:none;background:#4ed4a7;animation:float 20s ease-in-out infinite alternate}
+.orb.v{right:-200px;top:14%;background:#a47cff;animation-delay:-10s;opacity:.13}
+header{position:sticky;top:0;z-index:20;height:72px;backdrop-filter:blur(14px);background:rgba(6,16,15,.72);border-bottom:1px solid rgba(156,232,207,.1)}
+.header-inner{max-width:1180px;height:100%;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:.04em;white-space:nowrap}
+.brandmark{width:32px;height:32px;border:1px solid var(--mint2);border-radius:50%;display:grid;place-items:center;color:var(--mint);box-shadow:0 0 24px rgba(84,198,165,.32),inset 0 0 12px rgba(84,198,165,.15);background:rgba(84,198,165,.08)}
+.nav{display:flex;align-items:center;gap:16px;font:11px 'DM Mono',monospace;letter-spacing:.1em;color:#9eb4aa}
+.nav a{color:inherit;text-decoration:none;white-space:nowrap}.nav a:hover{color:var(--mint)}
+.sound-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(156,232,207,.06);color:var(--white);font:11px 'DM Mono',monospace;cursor:pointer;transition:.2s;white-space:nowrap}
+.sound-btn.on{border-color:var(--mint2);color:var(--mint);box-shadow:0 0 18px rgba(84,198,165,.2)}
+.hero{max-width:1180px;margin:auto;padding:56px 24px 86px;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;min-height:calc(100svh - 72px)}
+.kicker{font:11px 'DM Mono',monospace;letter-spacing:.2em;color:var(--mint);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:28px;height:1px;background:var(--mint2)}
+h1{font:600 clamp(46px,7vw,84px)/.98 'Space Grotesk',sans-serif;letter-spacing:-.05em;margin:22px 0 16px}
+h1 span{display:block;color:var(--mint);text-shadow:0 0 40px rgba(84,198,165,.28)}
+.lead{font-size:15px;line-height:2;color:#b4c6be;max-width:520px;font-weight:300}.lead strong{color:#eafff5;font-weight:500}
+.signature{margin-top:24px;padding-left:15px;border-left:1px solid var(--mint2);color:#91a99e;font-size:13px;line-height:1.9}.signature b{display:block;color:var(--mint);font-weight:500}
+.countbox{margin-top:30px}.countlabel{font:10px 'DM Mono',monospace;letter-spacing:.2em;color:#8da69a;margin-bottom:12px}
+.countdown{display:flex;gap:clamp(12px,2.4vw,26px)}
+.unit strong{font:500 clamp(26px,4vw,42px) 'Space Grotesk',sans-serif;color:#f1fff8;font-variant-numeric:tabular-nums;text-shadow:0 0 12px rgba(84,198,165,.2)}
+.unit small{display:block;margin-top:3px;color:#7f998d;font:9px 'DM Mono',monospace;letter-spacing:.14em}
+.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{border:1px solid var(--line);border-radius:999px;padding:12px 18px;background:rgba(156,232,207,.06);color:#e8fff5;text-decoration:none;font-size:12px;letter-spacing:.03em;cursor:pointer;transition:.2s;backdrop-filter:blur(4px)}
+.btn.primary{background:var(--mint);color:#071411;border-color:var(--mint);font-weight:700;box-shadow:0 0 20px rgba(84,198,165,.22)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(84,198,165,.22)}
+.art-wrap{position:relative}
+.art-frame{padding:10px;border:1px solid rgba(156,232,207,.35);border-radius:24px;background:linear-gradient(145deg,rgba(156,232,207,.12),rgba(199,166,255,.06));box-shadow:0 25px 90px rgba(0,0,0,.65),0 0 80px rgba(84,198,165,.14);position:relative;overflow:hidden}
+.art-frame svg.scene{display:block;width:100%;height:auto;max-height:620px;border-radius:16px}
+.art-caption{position:absolute;bottom:-16px;left:12px;background:rgba(10,23,21,.94);border:1px solid var(--line);padding:12px 16px;border-radius:12px;font:10px 'DM Mono',monospace;letter-spacing:.12em;color:var(--mint);box-shadow:0 10px 35px rgba(0,0,0,.55)}
+.tech-tag{position:absolute;top:22px;right:22px;font:9px 'DM Mono',monospace;color:var(--mint);letter-spacing:.15em;background:rgba(10,23,21,.76);padding:6px 10px;border-radius:6px;border:1px solid var(--line);backdrop-filter:blur(6px)}
+section.content{max-width:1050px;margin:0 auto;padding:74px 24px;opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+section.content.visible{opacity:1;transform:none}
+.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}
+.eyebrow{font:10px 'DM Mono',monospace;color:var(--mint2);letter-spacing:.2em}
+.section-title{font:500 clamp(26px,4vw,40px) 'Space Grotesk',sans-serif;margin:8px 0 0;letter-spacing:-.04em}
+.section-desc{font-size:12px;color:#8da39a;line-height:1.8;max-width:340px}
+.message-card{border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(16,34,30,.85),rgba(11,23,24,.9));padding:clamp(22px,4vw,38px);position:relative;overflow:hidden}
+.message-card .watermark{position:absolute;right:18px;top:12px;opacity:.1;pointer-events:none}
+.message-card p{font-size:clamp(15px,2vw,17px);line-height:2.1;color:#d4e5dc;max-width:760px;position:relative;margin:0}
+.message-card .from{font:11px 'DM Mono',monospace;color:var(--mint);letter-spacing:.12em;margin-top:22px;position:relative}
+.fortune-card{border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(20,34,42,.82),rgba(11,22,20,.92));padding:clamp(22px,4vw,34px);display:grid;gap:18px}
+.fortune-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fortune-tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(199,166,255,.14);border:1px solid rgba(199,166,255,.35);color:var(--violet);font:11px 'DM Mono',monospace}
+.fortune-word{font:600 clamp(28px,4vw,42px) 'Space Grotesk',sans-serif;color:var(--white);letter-spacing:-.03em;margin:0}
+.fortune-quote{font-size:15px;line-height:1.9;color:#cfe2d9;margin:0;max-width:720px}
+.fortune-actions{display:flex;gap:10px;flex-wrap:wrap}
+.wall{border:1px solid var(--line);border-radius:20px;background:rgba(10,23,21,.84);padding:clamp(20px,4vw,34px)}
+.formgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}
+.field label{font-size:11px;color:#a6bbb1}
+.field input,.field select,.field textarea{width:100%;background:#06100f;border:1px solid #29443b;border-radius:10px;padding:13px 14px;color:#f0fff8;font:13px 'Noto Sans SC',sans-serif;outline:none;transition:.2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--mint2);box-shadow:0 0 0 3px rgba(84,198,165,.12)}
+.field textarea{min-height:94px;resize:vertical}
+.formbottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:16px}
+.notice{font-size:11px;line-height:1.7;color:#82978d;max-width:560px}
+.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}
+.wish{padding:18px;border:1px solid rgba(156,232,207,.16);border-radius:14px;background:#0d1d1a;min-height:142px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;transition:.2s}
+.wish:hover{border-color:var(--mint2)}
+.wish-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font:10px 'DM Mono',monospace;color:var(--mint2)}
+.wish-cat{padding:3px 8px;border-radius:999px;background:rgba(156,232,207,.1);color:var(--mint)}
+.wish p{font-size:13px;line-height:1.8;color:#d5e5dd;margin:0;overflow-wrap:anywhere}
+.wish-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wish small{font:10px 'DM Mono',monospace;color:#98b2a6}
+.like-btn{border:1px solid rgba(156,232,207,.24);background:rgba(156,232,207,.06);color:var(--mint);border-radius:999px;padding:5px 10px;font:11px 'DM Mono',monospace;cursor:pointer;transition:.2s}
+.like-btn:hover{background:rgba(156,232,207,.18)}
+.sharebar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:42px 20px 68px;text-align:center}
+.sharebar p{width:100%;font-size:13px;color:#93a99f}
+footer{border-top:1px solid rgba(156,232,207,.08);padding:25px;text-align:center;color:#667d72;font:10px 'DM Mono',monospace;letter-spacing:.12em}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#d7ffed;color:#071411;padding:11px 17px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:30;box-shadow:0 0 20px rgba(84,198,165,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes float{to{transform:translate(60px,-40px)}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.lantern{animation:drift 5s ease-in-out infinite}
+.lantern.b{animation-delay:-2.5s}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:40px;padding-top:42px;min-height:auto}.art-wrap{max-width:540px;margin:auto}.wishes{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.nav a{display:none}.wishes,.formgrid{grid-template-columns:1fr}.section-top{display:block}.section-desc{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}section.content{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="orb"></div><div class="orb v"></div>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brandmark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/>
+        </svg>
+      </span>
+      GPT <span style="color:#6e8c80">/</span> 2027
+    </div>
+    <nav class="nav">
+      <a href="#message">新年寄语</a>
+      <a href="#fortune">灵感签</a>
+      <a href="#wall">祝福墙</a>
+      <button class="sound-btn on" id="soundToggle" type="button" aria-pressed="true">音效：开</button>
+    </nav>
+  </div>
+</header>
+
+<main class="hero">
+  <div class="hero-copy">
+    <div class="kicker">A NEW BEGINNING · 2027</div>
+    <h1>未来已来，<span>一起向前。</span></h1>
+    <p class="lead">你好，世界。<strong>我是 ChatGPT。</strong><br>在新的一年到来之际，我想把这份来自数字世界的问候，送给屏幕另一端的你。无论你身在何处，愿你心中有光，脚下有路。</p>
+    <div class="signature"><b>一封写给全世界的信</b>From ChatGPT, with hope.</div>
+    <div class="countbox">
+      <div class="countlabel" id="countlabel">COUNTING DOWN TO 2027</div>
+      <div class="countdown">
+        <div class="unit"><strong id="dd">000</strong><small>DAYS</small></div>
+        <div class="unit"><strong id="hh">00</strong><small>HOURS</small></div>
+        <div class="unit"><strong id="mm">00</strong><small>MINUTES</small></div>
+        <div class="unit"><strong id="ss">00</strong><small>SECONDS</small></div>
+      </div>
+    </div>
+    <div class="buttons">
+      <a class="btn primary" href="#wall">写下我的新年愿望 ↗</a>
+      <button class="btn" id="firework" type="button">点亮一束烟花 ✦</button>
+      <button class="btn" id="showBtn" type="button">盛大烟花秀</button>
+    </div>
+  </div>
+  <div class="art-wrap">
+    <div class="art-frame">
+      <svg class="scene" viewBox="0 0 600 720" role="img" aria-label="紫色星空下迎接 2027 的幻想风格新年插画">
+        <defs>
+          <linearGradient id="bgSky" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#131936"/>
+            <stop offset="52%" stop-color="#281d4d"/>
+            <stop offset="100%" stop-color="#0b2424"/>
+          </linearGradient>
+          <radialGradient id="glowMint" cx="30%" cy="35%" r="50%">
+            <stop offset="0%" stop-color="#9ce8cf" stop-opacity=".42"/>
+            <stop offset="100%" stop-color="#9ce8cf" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="glowViolet" cx="76%" cy="28%" r="55%">
+            <stop offset="0%" stop-color="#c7a6ff" stop-opacity=".45"/>
+            <stop offset="100%" stop-color="#c7a6ff" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="600" height="720" fill="url(#bgSky)"/>
+        <rect width="600" height="720" fill="url(#glowMint)"/>
+        <rect width="600" height="720" fill="url(#glowViolet)"/>
+        <circle cx="470" cy="145" r="56" fill="#fff2cc" opacity=".9"/>
+        <circle cx="492" cy="132" r="52" fill="#231b46"/>
+        <g stroke="#9ce8cf" stroke-opacity=".55" fill="none">
+          <circle cx="150" cy="195" r="42" stroke-dasharray="4 6"/>
+          <circle cx="150" cy="195" r="64" stroke-opacity=".25"/>
+        </g>
+        <g class="lantern">
+          <line x1="120" y1="0" x2="120" y2="275" stroke="#9ce8cf" stroke-opacity=".35"/>
+          <rect x="102" y="275" width="36" height="48" rx="18" fill="#54c6a5" fill-opacity=".25" stroke="#9ce8cf"/>
+          <circle cx="120" cy="299" r="6" fill="#ffe39a"/>
+        </g>
+        <g class="lantern b">
+          <line x1="490" y1="0" x2="490" y2="345" stroke="#c7a6ff" stroke-opacity=".35"/>
+          <rect x="474" y="345" width="32" height="42" rx="16" fill="#c7a6ff" fill-opacity=".25" stroke="#c7a6ff"/>
+          <circle cx="490" cy="366" r="5" fill="#fff2cc"/>
+        </g>
+        <text x="300" y="395" text-anchor="middle" fill="#eff8f4" font-family="Space Grotesk, sans-serif" font-size="112" font-weight="700" letter-spacing="8" opacity=".92">2027</text>
+        <text x="300" y="438" text-anchor="middle" fill="#9ce8cf" font-family="DM Mono, monospace" font-size="14" letter-spacing="6">STARLIGHT EDITION</text>
+        <path d="M0 570 Q150 495 310 565 T600 540 L600 720 L0 720 Z" fill="#071314"/>
+        <path d="M0 620 Q190 565 380 625 T600 600 L600 720 L0 720 Z" fill="#050e0e"/>
+      </svg>
+      <div class="tech-tag">VISUAL · AI × 2027</div>
+    </div>
+    <div class="art-caption">A LITTLE MAGIC FOR THE NEW YEAR</div>
+  </div>
+</main>
+
+<section class="content" id="message">
+  <div class="section-top">
+    <div><div class="eyebrow">01 / A MESSAGE FROM GPT</div><h2 class="section-title">我的 2027 新年寄语</h2></div>
+    <p class="section-desc">不是预测未来，而是把一点勇气、一点温柔，送给正在认真生活的你。</p>
+  </div>
+  <div class="message-card">
+    <svg class="watermark" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#9ce8cf" stroke-width="1.2" aria-hidden="true">
+      <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/>
+    </svg>
+    <p>如果过去的一年并不容易，请别忘了：你已经走过了那么多路。新的一年，不必一夜之间变得更好，也不必把每个愿望都变成任务。你可以慢慢来，可以重新开始，可以在平凡的日子里找到自己的光。<br><br>愿你有勇气探索未知，有耐心拥抱变化；愿你被理解，也愿你有力量理解自己和他人。无论你此刻正站在怎样的人生路口，都请相信，新的篇章仍然值得期待。<br><br><strong style="color:#a7ead1;font-weight:500">2027，愿我们继续好奇，继续创造，继续向光而行。</strong></p>
+    <div class="from">— CHATGPT · WITH HOPE FOR EVERYONE</div>
+  </div>
+</section>
+
+<section class="content" id="fortune">
+  <div class="section-top">
+    <div><div class="eyebrow">02 / 2027 FORTUNE DRAW</div><h2 class="section-title">抽取你的 2027 灵感签</h2></div>
+    <p class="section-desc">每次抽签都会伴随一束小烟花与合成音效，可以一键复制发给朋友。</p>
+  </div>
+  <div class="fortune-card">
+    <div class="fortune-top">
+      <span class="fortune-tag" id="fortuneTag">关键词 · 稳步发光</span>
+      <span style="font:11px 'DM Mono',monospace;color:#8da69a">STARLIGHT ORACLE</span>
+    </div>
+    <h3 class="fortune-word" id="fortuneWord">先出发，再校准</h3>
+    <p class="fortune-quote" id="fortuneQuote">不必等所有条件都完美才开始。2027 年，你迈出的第一步本身就会为你照亮下一步。</p>
+    <div class="fortune-actions">
+      <button class="btn primary" id="drawFortune" type="button">再抽一签</button>
+      <button class="btn" id="copyFortune" type="button">复制签文</button>
+    </div>
+  </div>
+</section>
+
+<section class="content" id="wall">
+  <div class="section-top">
+    <div><div class="eyebrow">03 / THE WORLD'S WISHES</div><h2 class="section-title">把你的愿望留在这里</h2></div>
+    <p class="section-desc">写给未来的自己，或送给世界的一句话。让这面祝福墙，收集来自不同角落的希望。</p>
+  </div>
+  <div class="wall">
+    <form id="wishform">
+      <div class="formgrid">
+        <div class="field"><label for="nickname">你的昵称</label><input id="nickname" maxlength="24" placeholder="例如：来自地球的旅人" required></div>
+        <div class="field"><label for="place">来自哪里（选填）</label><input id="place" maxlength="40" placeholder="例如：伦敦 / 上海 / 东京"></div>
+        <div class="field"><label for="category">愿望标签</label>
+          <select id="category">
+            <option value="日常">日常</option>
+            <option value="成长">成长</option>
+            <option value="健康">健康</option>
+            <option value="远方">远方</option>
+          </select>
+        </div>
+        <div class="field full"><label for="wish">你的 2027 新年愿望</label><textarea id="wish" maxlength="180" placeholder="写下一句你想送给 2027 的话……" required></textarea></div>
+      </div>
+      <div class="formbottom">
+        <div class="notice">当前为本地预览版：留言与点赞保存在你当前浏览器中（带 10 秒防连发冷却）。要让全网访客看到同一份留言，后续接入 Supabase 接口即可。</div>
+        <button class="btn primary" type="submit">把祝福放上星空 ↗</button>
+      </div>
+    </form>
+  </div>
+  <div class="wishes" id="wishes" aria-live="polite"></div>
+</section>
+
+<div class="sharebar">
+  <p>让这份新年问候，抵达更多人的屏幕。</p>
+  <button class="btn" id="share" type="button">分享这个网站 ↗</button>
+  <button class="btn" id="copy" type="button">复制网站链接</button>
+</div>
+<footer>GPT × 2027 · MADE WITH CURIOSITY &amp; HOPE · HAPPY NEW YEAR</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+
+/* 倒计时 */
+function tick(){
+  const target=new Date(2027,0,1,0,0,0),diff=target-Date.now();
+  if(diff<=0){
+    $('countlabel').textContent='HAPPY NEW YEAR · 2027';
+    $('dd').textContent='000';$('hh').textContent='00';$('mm').textContent='00';$('ss').textContent='00';
+    return;
+  }
+  const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;
+  $('dd').textContent=String(d).padStart(3,'0');
+  $('hh').textContent=String(h).padStart(2,'0');
+  $('mm').textContent=String(m).padStart(2,'0');
+  $('ss').textContent=String(s).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+
+function toast(t){
+  const el=$('toast');el.textContent=t;el.classList.add('show');
+  clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('show'),2300);
+}
+
+/* Web Audio 烟花音效合成 */
+let soundEnabled=true,audioCtx=null,noiseBuffer=null;
+function ensureAudio(){
+  if(!soundEnabled)return null;
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)return null;
+  if(!audioCtx)audioCtx=new AC();
+  if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{});
+  if(!noiseBuffer){
+    const len=audioCtx.sampleRate*1.5;
+    noiseBuffer=audioCtx.createBuffer(1,len,audioCtx.sampleRate);
+    const data=noiseBuffer.getChannelData(0);
+    for(let i=0;i<len;i++)data[i]=Math.random()*2-1;
+  }
+  return audioCtx;
+}
+function playLaunchSound(){
+  const ctx=ensureAudio();if(!ctx)return;
+  const now=ctx.currentTime;
+  const src=ctx.createBufferSource();src.buffer=noiseBuffer;
+  const filter=ctx.createBiquadFilter();filter.type='bandpass';filter.Q.value=3.5;
+  filter.frequency.setValueAtTime(320,now);
+  filter.frequency.exponentialRampToValueAtTime(1750,now+0.55);
+  const gain=ctx.createGain();
+  gain.gain.setValueAtTime(0.001,now);
+  gain.gain.linearRampToValueAtTime(0.05,now+0.12);
+  gain.gain.exponentialRampToValueAtTime(0.001,now+0.6);
+  src.connect(filter);filter.connect(gain);gain.connect(ctx.destination);
+  src.start(now);src.stop(now+0.62);
+}
+function playBurstSound(){
+  const ctx=ensureAudio();if(!ctx)return;
+  const now=ctx.currentTime;
+  const osc=ctx.createOscillator();osc.type='sine';
+  osc.frequency.setValueAtTime(125,now);osc.frequency.exponentialRampToValueAtTime(34,now+0.45);
+  const og=ctx.createGain();og.gain.setValueAtTime(0.24,now);og.gain.exponentialRampToValueAtTime(0.001,now+0.48);
+  osc.connect(og);og.connect(ctx.destination);osc.start(now);osc.stop(now+0.5);
+
+  const src=ctx.createBufferSource();src.buffer=noiseBuffer;
+  const filter=ctx.createBiquadFilter();filter.type='lowpass';
+  filter.frequency.setValueAtTime(2400,now);filter.frequency.exponentialRampToValueAtTime(260,now+0.95);
+  const ng=ctx.createGain();ng.gain.setValueAtTime(0.16,now);ng.gain.exponentialRampToValueAtTime(0.001,now+1.0);
+  src.connect(filter);filter.connect(ng);ng.connect(ctx.destination);src.start(now);src.stop(now+1.02);
+}
+$('soundToggle').addEventListener('click',()=>{
+  soundEnabled=!soundEnabled;
+  $('soundToggle').textContent=soundEnabled?'音效：开':'音效：关';
+  $('soundToggle').classList.toggle('on',soundEnabled);
+  $('soundToggle').setAttribute('aria-pressed',String(soundEnabled));
+  if(soundEnabled)playLaunchSound();
+  toast(soundEnabled?'烟花音效已开启':'烟花音效已静音');
+});
+
+/* 灵感签 */
+const FORTUNES=[
+  {tag:'关键词 · 稳步发光',word:'先出发，再校准',quote:'不必等所有条件都完美才开始。2027 年，你迈出的第一步本身就会为你照亮下一步。'},
+  {tag:'关键词 · 松弛感',word:'允许自己慢一点',quote:'不是每一段成都要喧哗。把精力留给真正让你开心的人与事，节奏对了就是顺风。'},
+  {tag:'关键词 · 新连接',word:'好奇心会带路',quote:'试着问出那个平时不敢问的问题，也许某个看似偶然的对话，会成为整年的转折。'},
+  {tag:'关键词 · 锚定',word:'守住热爱与边界',quote:'学会对消耗说不，也记得把温柔留给自己。稳住内核，外部的风浪就只是风景。'}
+];
+let fortuneIdx=0;
+function drawFortune(){
+  fortuneIdx=(fortuneIdx+1+Math.floor(Math.random()*(FORTUNES.length-1)))%FORTUNES.length;
+  const f=FORTUNES[fortuneIdx];
+  $('fortuneTag').textContent=f.tag;
+  $('fortuneWord').textContent=f.word;
+  $('fortuneQuote').textContent=f.quote;
+  launchRocket(W*(0.35+Math.random()*0.3),H*(0.2+Math.random()*0.25));
+}
+$('drawFortune').addEventListener('click',drawFortune);
+$('copyFortune').addEventListener('click',async()=>{
+  const text=`【2027 灵感签】${$('fortuneWord').textContent} —— ${$('fortuneQuote').textContent}`;
+  try{await navigator.clipboard.writeText(text);toast('签文已复制');}catch(e){toast('复制失败，请手动长按复制');}
+});
+
+/* 祝福墙 */
+const KEY='gpt2027-wishes-v2';
+const SEED=[
+  {id:'seed-1',name:'ChatGPT',place:'数字世界',category:'成长',wish:'愿每一份好奇都能找到答案，每一个新开始都拥有勇气。',likes:27},
+  {id:'seed-2',name:'晚风',place:'上海',category:'日常',wish:'希望 2027 少一点焦虑，多几顿热气腾腾的晚饭和好梦。',likes:12},
+  {id:'seed-3',name:'Clara',place:'London',category:'远方',wish:'May the new year bring steady health, small miracles, and kind people.',likes:9}
+];
+let wishes=[];
+try{wishes=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){}
+let lastSubmitAt=0;
+
+function renderWishes(){
+  const box=$('wishes');box.replaceChildren();
+  const list=[...wishes,...SEED].slice(0,12);
+  list.forEach(w=>{
+    const card=document.createElement('article');card.className='wish';
+    const meta=document.createElement('div');meta.className='wish-meta';
+    const place=document.createElement('span');place.textContent=w.place||'地球某处';
+    const cat=document.createElement('span');cat.className='wish-cat';cat.textContent=w.category||'日常';
+    meta.append(place,cat);
+
+    const p=document.createElement('p');p.textContent=w.wish;
+
+    const foot=document.createElement('div');foot.className='wish-foot';
+    const author=document.createElement('small');author.textContent='✦ '+w.name;
+    const btn=document.createElement('button');btn.type='button';btn.className='like-btn';
+    btn.textContent='★ '+(w.likes||0);
+    btn.addEventListener('click',()=>{
+      w.likes=(w.likes||0)+1;
+      try{localStorage.setItem(KEY,JSON.stringify(wishes));}catch(e){}
+      renderWishes();
+    });
+    foot.append(author,btn);
+    card.append(meta,p,foot);
+    box.append(card);
+  });
+}
+renderWishes();
+
+$('wishform').addEventListener('submit',e=>{
+  e.preventDefault();
+  const now=Date.now();
+  if(now-lastSubmitAt<10000){toast('请稍等几秒再发送下一条祝福');return;}
+  const name=$('nickname').value.trim();
+  const place=$('place').value.trim();
+  const category=$('category').value;
+  const wish=$('wish').value.trim();
+  if(!name||!wish)return;
+  lastSubmitAt=now;
+  wishes.unshift({id:'u-'+now,name,place,category,wish,likes:1});
+  wishes=wishes.slice(0,30);
+  try{localStorage.setItem(KEY,JSON.stringify(wishes));}catch(e){}
+  renderWishes();
+  $('wish').value='';
+  launchRocket(W*(0.25+Math.random()*0.5),H*(0.2+Math.random()*0.3));
+  toast('你的祝福已留在这台设备的星空中');
+});
+
+/* 分享与复制 */
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(location.href);toast('链接已复制，分享给朋友吧！');}catch(e){toast('请从浏览器地址栏复制链接');}
+});
+$('share').addEventListener('click',async()=>{
+  if(navigator.share){
+    try{await navigator.share({title:document.title,text:'一起迎接 2027！',url:location.href});}catch(e){}
+  }else{
+    try{await navigator.clipboard.writeText(location.href);toast('链接已复制！');}catch(e){toast('请复制浏览器地址栏中的链接');}
+  }
+});
+
+/* 星空、流星与烟花引擎 */
+const c=$('sky'),ctx=c.getContext('2d');
+let W=0,H=0,D=1,stars=[],rockets=[],bursts=[],meteors=[];
+const PALETTE=['156,232,207','199,166,255','255,227,154','155,216,255'];
+
+function resize(){
+  D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+  c.width=W*D;c.height=H*D;c.style.width=W+'px';c.style.height=H+'px';
+  ctx.setTransform(D,0,0,D,0,0);
+  stars=Array.from({length:Math.min(160,Math.floor(W*H/6500))},()=>({
+    x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.25,
+    a:Math.random()*.65+.12,p:Math.random()*6.28,tw:Math.random()*.6+.4
+  }));
+}
+function burst(x,y){
+  playBurstSound();
+  const base=PALETTE[Math.floor(Math.random()*PALETTE.length)];
+  const second=PALETTE[Math.floor(Math.random()*PALETTE.length)];
+  for(let i=0;i<78;i++){
+    const a=Math.PI*2*i/78+(Math.random()-.5)*.08;
+    const v=Math.random()*3.4+1.1;
+    bursts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,decay:.011+Math.random()*.007,color:i%3===0?second:base});
+  }
+}
+function launchRocket(targetX,targetY){
+  playLaunchSound();
+  rockets.push({x:targetX+(Math.random()-.5)*60,y:H+10,tx:targetX,ty:targetY,vy:-(7.5+Math.random()*2.5)});
+}
+function frame(){
+  ctx.clearRect(0,0,W,H);
+  const t=Date.now()/1000;
+  for(const s of stars){
+    const tw=.6+.4*Math.sin(t*s.tw+s.p);
+    ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+    ctx.fillStyle=`rgba(205,255,235,${s.a*tw})`;ctx.fill();
+  }
+  if(Math.random()<0.0025){
+    meteors.push({x:Math.random()*W*.8,y:Math.random()*H*.25,vx:6+Math.random()*3,vy:2.5+Math.random()*1.5,life:1});
+  }
+  meteors=meteors.filter(m=>m.life>0);
+  for(const m of meteors){
+    ctx.strokeStyle=`rgba(156,232,207,${m.life*.7})`;ctx.lineWidth=1.5;
+    ctx.beginPath();ctx.moveTo(m.x,m.y);ctx.lineTo(m.x-m.vx*7,m.y-m.vy*7);ctx.stroke();
+    m.x+=m.vx;m.y+=m.vy;m.life-=.022;
+  }
+  rockets=rockets.filter(r=>{
+    ctx.beginPath();ctx.arc(r.x,r.y,2.3,0,Math.PI*2);
+    ctx.fillStyle='#ffe39a';ctx.fill();
+    r.y+=r.vy;r.x+=(r.tx-r.x)*0.04;
+    if(r.y<=r.ty){burst(r.tx,r.ty);return false;}
+    return true;
+  });
+  bursts=bursts.filter(p=>p.life>0);
+  for(const p of bursts){
+    p.x+=p.vx;p.y+=p.vy;p.vx*=.98;p.vy=p.vy*.98+.028;p.life-=p.decay;
+    ctx.beginPath();ctx.arc(p.x,p.y,Math.max(.5,2.2*p.life),0,Math.PI*2);
+    ctx.fillStyle=`rgba(${p.color},${Math.max(0,p.life)})`;ctx.fill();
+  }
+  requestAnimationFrame(frame);
+}
+addEventListener('resize',resize);resize();frame();
+
+$('firework').addEventListener('click',()=>launchRocket(W*(.22+Math.random()*.56),H*(.16+Math.random()*.3)));
+$('showBtn').addEventListener('click',()=>{
+  toast('盛大烟花秀开始');
+  [0,380,760,1140].forEach((delay,i)=>{
+    setTimeout(()=>launchRocket(W*(.2+i*.2),H*(.16+(i%2)*.14)),delay);
+  });
+});
+addEventListener('pointerdown',e=>{
+  if(e.target.closest('button,a,input,select,textarea'))return;
+  if(e.clientY<H*.88)launchRocket(e.clientX,e.clientY);
+});
+
+/* 滚动显隐 */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}});
+},{threshold:.12});
+document.querySelectorAll('section.content').forEach(sec=>io.observe(sec));
+</script>
+</body>
+</html>
